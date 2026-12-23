@@ -96,11 +96,6 @@ pressure, respect procedure, test before you ship.
 | SkillsBuild digital credential | IBM / Credly | 2025 |
 | CITI certified | CITI Program | 2026 |
 
-### GitHub Stats
-
-[![Tafadzwa's GitHub stats](https://github-readme-stats.vercel.app/api?username=tafadzwa-terrence&show_icons=true&theme=default)](https://github.com/tafadzwa-terrence)
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=tafadzwa-terrence&theme=default)](https://github.com/tafadzwa-terrence)
-
 ### Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tafadzwa-t-nhesvure)
